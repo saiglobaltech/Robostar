@@ -18,4 +18,6 @@ echo Admin panel: http://127.0.0.1:8000/admin/
 echo Press CTRL+C to stop the server
 echo.
 
+cd src
 python manage.py runserver
+cd ..

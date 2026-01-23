@@ -16,4 +16,6 @@ Write-Host "Admin panel: http://127.0.0.1:8000/admin/" -ForegroundColor Yellow
 Write-Host "Press CTRL+BREAK to stop the server" -ForegroundColor Red
 Write-Host ""
 
+cd src
 python manage.py runserver
+cd ..

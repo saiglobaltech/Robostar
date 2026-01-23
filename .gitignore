@@ -4,9 +4,6 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
-venv/
-ENV/
 build/
 develop-eggs/
 dist/
@@ -23,16 +20,22 @@ wheels/
 .installed.cfg
 *.egg
 
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
 # Django
 *.log
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
-media/
-staticfiles/
-static_root/
+/media
+/staticfiles
+/static_root
 
-# Environment
+# Environment Variables
 .env
 .env.local
 .env.*.local
@@ -52,10 +55,18 @@ Thumbs.db
 .coverage
 htmlcov/
 .pytest_cache/
+.tox/
 
 # Celery
 celerybeat-schedule
 celerybeat.pid
 
-# Redis dumps
+# Redis
 dump.rdb
+
+# Logs
+logs/
+*.log
+
+# Static files
+/static
